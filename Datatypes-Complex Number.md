@@ -13,15 +13,19 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 ```
-a = 5 + 6j
-b = 11 + 10j
-print(a + b)
+a = int(input())
+b = int(input())
+
+x = complex(a, b)
+
+print(x)
+print(x.real)
+print(x.imag)
 ```
 
 ## Output
-```
-(16+16j)
-```
+<img width="232" height="172" alt="image" src="https://github.com/user-attachments/assets/54ed45e9-9731-44f6-8d20-fd3909958b32" />
+
 ## Result
 
 Thus the prgram has been successfully executed.
